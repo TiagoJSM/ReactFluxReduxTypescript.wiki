@@ -1,5 +1,5 @@
 * [Introduction](https://github.com/TiagoJSM/ReactFluxReduxTypescript/wiki/Introduction)
-* And what are they?
+* [And what are They?](https://github.com/TiagoJSM/ReactFluxReduxTypescript/wiki/And-what-are-they%3F)
 * Reasons to use them
 * Introduction to the demos
 * Demo comparison
