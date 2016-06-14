@@ -1,4 +1,4 @@
-* Introduction
+* [Introduction](https://github.com/TiagoJSM/ReactFluxReduxTypescript/wiki/Introduction)
 * And what are they?
 * Reasons to use them
 * Introduction to the demos
