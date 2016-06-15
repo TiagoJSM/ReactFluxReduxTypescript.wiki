@@ -6,4 +6,4 @@
 * [Strong and weak points of React](https://github.com/TiagoJSM/ReactFluxReduxTypescript/wiki/Strong-and-weak-points-of-React)
 * [FB’s Flux and Redux in comparison](https://github.com/TiagoJSM/ReactFluxReduxTypescript/wiki/FB%E2%80%99s-Flux-and-Redux-in-comparison)
 * Conclusion
-* References
+* [References](https://github.com/TiagoJSM/ReactFluxReduxTypescript/wiki/References)
