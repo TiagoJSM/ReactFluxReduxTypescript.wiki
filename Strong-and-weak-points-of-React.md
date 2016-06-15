@@ -1,0 +1,10 @@
+As mentioned before React is not a framework, it’s a library, so don’t expect to see React do as much as, for example, Angular does out of the box, but for sure what it does does well.
+* React components is as close as we can get to create HTML components, they help to make the code cleaner and reusable when coded the right way.
+* React makes the frontend code organized, it helps to define a structure in the architecture that can be quite difficult in javascript due to the difficulty of establishing standards in frontend applications.
+* React components helps programmers to avoid accessing the DOM during events, letting them focus on using the data instead of how to get the data and how to manage the DOM structures.
+* Tools around React and the different libraries that interoperate with it allow for a more pleasant experience when writing code and when debugging. JSX and TSX allows to create components with HTML syntax, make the code smaller and more readable, while React development tools for browsers allow to read React’s virtual DOM the same way the browser DOM can be read as well as view the information in each node and the state of the store.
+
+But not everything is good in React, specially for new comers where some concepts behind React and Flux architectures can be difficult to understand.
+* The change from other architectures to Flux can lead to a lot of questions and doubts of how applications should be coded, it’s always important to define what data should be kept in a Store to be passed to different components, how this data can be modified is usually a big question that newcomers have because they’re afraid of storing data the wrong way.
+* React being a library requires other libraries to be used together to create an application without creating unnecessary code, for people that are not familiar with the libraries created by the community they can become intimidated by the choices they need to take, losing more time making these choices than actually learning React.
+
