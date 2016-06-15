@@ -3,7 +3,7 @@
 * [Reasons to use them](https://github.com/TiagoJSM/ReactFluxReduxTypescript/wiki/Reasons-to-use-them)
 * [Introduction to the demos](https://github.com/TiagoJSM/ReactFluxReduxTypescript/wiki/Introduction-to-the-demos)
 * [Demo comparison](https://github.com/TiagoJSM/ReactFluxReduxTypescript/wiki/Demo-comparison)
-* Strong and weak points of React
+* [Strong and weak points of React](https://github.com/TiagoJSM/ReactFluxReduxTypescript/wiki/Strong-and-weak-points-of-React)
 * FB’s Flux and Redux in comparison
 * Conclusion
 * References
