@@ -9,5 +9,5 @@
 * Start the server by running on the command line **npm start**, now you should be able to access the application from your browser navigating to http://localhost:8000/
 
 ### To run Redux demo
-* Inside **supermarket-flux-react-typescript** or **supermarket-redux-react-typescript**, depending on which project you want to run, install the node packages and typings, for that on the command line run **npm install** and **typings  install**
+* Inside **supermarket-redux-react-typescript** install the node packages and typings, for that on the command line run **npm install** and **typings  install**
 * Start the server by running on the command line **npm start**, now you should be able to access the application from your browser navigating to http://localhost:8000/
