@@ -1,0 +1,7 @@
+One of the strong points of React is to allow developers to write components, that semantically look and behave like HTML tags (if you use jsx or tsx), this syntax makes code more clear and familiar, gives the developer a sense of where the code related to the UI starts and ends, separating the visual code from the UI’s logical code.
+
+Applications flow becomes more predictable. Javascript is a liberal programming language, and things can easily get out of control when writing big applications, specially if the user is new to the language, writing the same UI in javascript/jQuery can easily turn in a pile of unreadable and unorganized code, without any notion of flow. React simplifies this with the use of a single direction for the data flow and another single direction of the event flow for communication between components.
+
+React easily interoperates with other existing technologies, it’s not mutually exclusive, plugging in other libraries is as simple as it always was, and being a small library doesn’t enforce you to follow certain paths that other frameworks, like angular, would make/strongly recommend you to follow, giving you more freedom when you need it.
+
+A large community constantly growing, can’t argue that this will always be a strong point of one technology, if more people have to deal with the same problem it’s certain that good solutions will easily be founded when searching the web or asking other developers.
