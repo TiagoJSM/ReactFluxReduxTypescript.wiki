@@ -1,5 +1,3 @@
-## Welcome to the ReactFluxReduxTypescript wiki!
-
 ## Instructions to run the demos:
 
 * Install **NodeJS** and **NPM**, for that follow [this  link](https://docs.npmjs.com/getting-started/installing-node) 
