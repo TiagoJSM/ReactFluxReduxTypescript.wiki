@@ -1,3 +1,4 @@
+* [Instructions](https://github.com/TiagoJSM/ReactFluxReduxTypescript/wiki)
 * [Introduction](https://github.com/TiagoJSM/ReactFluxReduxTypescript/wiki/Introduction)
 * [And what are they?](https://github.com/TiagoJSM/ReactFluxReduxTypescript/wiki/And-what-are-they%3F)
 * [Reasons to use them](https://github.com/TiagoJSM/ReactFluxReduxTypescript/wiki/Reasons-to-use-them)
